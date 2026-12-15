@@ -24,13 +24,21 @@ Ahí puedes comentar, dar sugerencias o avisar de errores.
      se quedará en blanco o se colgará. Rom Patcher JS enseña el CRC32 de tu ROM antes de parchear.
 2. Aplica el parche [`GhostGrey_ES.bps`](https://github.com/SeCaVa/GhostGrey-Traduccion/releases/latest) con
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (desde el navegador) o con Floating IPS (Flips).
-3. El resultado es una ROM de 32 MB con **CRC32 `61EFDA86`**. Juega con cualquier emulador de GBA (mGBA
+3. El resultado es una ROM de 32 MB con **CRC32 `E741ED6B`**. Juega con cualquier emulador de GBA (mGBA
    recomendado).
 
-Versión actual: **v1.08**. SHA-256 del parche: `0b060bbe7c0e7aa44ae51fa6d3b8017e23842b70a072083795ecf367cfbadced`.
+Versión actual: **v1.09**. SHA-256 del parche: `69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277`.
 
 El parche se aplica **directamente a FireRed USA**: no hace falta parchear antes el hack en inglés, porque ya
 lo incluye.
+
+### Novedades de la v1.09
+
+- Textos con los saltos de línea rehechos (unos 1.100 diálogos): ya no quedan nombres propios ni signos «¡ ¿» partidos entre dos líneas.
+- Dos frases que seguían en inglés al leerlas el juego («Te odio.», «¡Sé rebelde!») ya salen en castellano.
+- Easy Chat: «YO» y «NECESITO» en lugar de «I» y «A».
+- Entrenadoras con su clase en femenino: «Trascendida» (Agatha, Sabrina), «Marinera» y «Jardinera».
+- Corregidos varios signos de exclamación e interrogación y mayúsculas sueltas.
 
 ### Novedades de la v1.08
 
@@ -342,9 +350,9 @@ Feel free to leave comments, suggestions or bug reports there.
      game will show a white screen or crash. Rom Patcher JS shows your ROM's CRC32 before patching.
 2. Apply the patch [`GhostGrey_ES.bps`](https://github.com/SeCaVa/GhostGrey-Traduccion/releases/latest) with
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in the browser) or with Floating IPS (Flips).
-3. The result is a 32 MB ROM with **CRC32 `61EFDA86`**. Play it on any GBA emulator (mGBA recommended).
+3. The result is a 32 MB ROM with **CRC32 `E741ED6B`**. Play it on any GBA emulator (mGBA recommended).
 
-Current version: **v1.08**. Patch SHA-256: `0b060bbe7c0e7aa44ae51fa6d3b8017e23842b70a072083795ecf367cfbadced`.
+Current version: **v1.09**. Patch SHA-256: `69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277`.
 
 The patch applies **directly to FireRed USA**: you don't need to patch the English hack first, it's already included.
 

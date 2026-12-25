@@ -24,13 +24,21 @@ Ahí puedes comentar, dar sugerencias o avisar de errores.
      se quedará en blanco o se colgará. Rom Patcher JS enseña el CRC32 de tu ROM antes de parchear.
 2. Aplica el parche [`GhostGrey_ES.bps`](https://github.com/SeCaVa/GhostGrey-Traduccion/releases/latest) con
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (desde el navegador) o con Floating IPS (Flips).
-3. El resultado es una ROM de 32 MB con **CRC32 `E741ED6B`**. Juega con cualquier emulador de GBA (mGBA
+3. El resultado es una ROM de 32 MB con **CRC32 `268042B9`**. Juega con cualquier emulador de GBA (mGBA
    recomendado).
 
-Versión actual: **v1.09**. SHA-256 del parche: `69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277`.
+Versión actual: **v1.1**. SHA-256 del parche: `75781c53f19a94991239e4f4786bd68a6dd10de37735ff7215d3091228124e9c`.
 
 El parche se aplica **directamente a FireRed USA**: no hace falta parchear antes el hack en inglés, porque ya
 lo incluye.
+
+### Novedades de la v1.1
+
+- Rótulos gráficos en castellano: «Lv.» → «Nv.» y «CANCEL» en el menú de marcas del PC y en el intercambio, y «EFECTO» en la pantalla de recordar movimientos.
+- Sala de conexión con las frases y carteles oficiales del Rojo Fuego en castellano (selección de combate e intercambio, color de la tarjeta de Entrenador, «Comunicando…»).
+- 25 categorías de la Pokédex con su nombre oficial en castellano (Castiarena, Zombicoraza, Ent Gélido…).
+- Traducido el discurso final de Joey Zeed; la lista de canciones de los créditos cabe entera y sin nombres partidos.
+- Corregidos los textos del Prof. Oak y el Sr. Fuji, las Piedras Lunares, el Dónut Jalea, la «N» de ENVIAR y varios saltos de línea; «Hexágono2» ya no se queda en inglés.
 
 ### Novedades de la v1.09
 
@@ -350,9 +358,9 @@ Feel free to leave comments, suggestions or bug reports there.
      game will show a white screen or crash. Rom Patcher JS shows your ROM's CRC32 before patching.
 2. Apply the patch [`GhostGrey_ES.bps`](https://github.com/SeCaVa/GhostGrey-Traduccion/releases/latest) with
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in the browser) or with Floating IPS (Flips).
-3. The result is a 32 MB ROM with **CRC32 `E741ED6B`**. Play it on any GBA emulator (mGBA recommended).
+3. The result is a 32 MB ROM with **CRC32 `268042B9`**. Play it on any GBA emulator (mGBA recommended).
 
-Current version: **v1.09**. Patch SHA-256: `69bebfc69b3ab87a7ac0481888e8cbdb436605cf1d81ad0386001c5c959dc277`.
+Current version: **v1.1**. Patch SHA-256: `75781c53f19a94991239e4f4786bd68a6dd10de37735ff7215d3091228124e9c`.
 
 The patch applies **directly to FireRed USA**: you don't need to patch the English hack first, it's already included.
 
